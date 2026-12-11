@@ -1,11 +1,38 @@
-# 👩🏻‍💼 About Me:
-✍🏻 BS Information System Degree<br>👩🏻‍🎓 at Bicol University Polangui
+<div align="center">
 
+# Mark Erick P. Serrano
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+**Full Stack Web Developer & 3D Artist**
+
+BS Information Systems · Bicol University — Polangui Campus
+
+[**Portfolio**](https://markerick.dev) &nbsp;·&nbsp; [**Browse repositories**](https://github.com/renjiyomo?tab=repositories)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=renjiyomo&icon=0&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+I build web applications, from user interfaces and backend features to databases and deployment. I also work on 3D models and assets for Roblox projects.
+
+### Technologies
+
+**Frontend & UI**  
+`HTML5` · `CSS3` · `JavaScript` · `React` · `Tailwind CSS` · `Blade`
+
+**Backend & authentication**  
+`PHP` · `Laravel` · `Auth.js / NextAuth.js` · `Google OAuth` · `Cloudflare Turnstile`
+
+**Databases & ORM**  
+`MySQL` · `MariaDB` · `PostgreSQL` · `Supabase` · `Neon` · `Drizzle ORM / Kit`
+
+**Development & deployment**  
+`Git` · `GitHub` · `Vite` · `Composer` · `VS Code` · `Figma` · `Vercel` · `Cloudinary`
+
+**3D & additional experience**  
+`Blender` · `Roblox Studio` · `C++` · `MongoDB`
+
+---
+
+Explore my public repositories here on GitHub, or visit **[markerick.dev](https://markerick.dev)** for my portfolio and other work.
