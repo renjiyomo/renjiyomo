@@ -6,7 +6,7 @@
 
 BS Information Systems · Bicol University — Polangui Campus
 
-[**Portfolio**](https://markerick.dev) &nbsp;·&nbsp; [**Browse repositories**](https://github.com/renjiyomo?tab=repositories)
+[**Portfolio — markerick.dev**](https://markerick.dev)
 
 </div>
 
@@ -14,15 +14,18 @@ BS Information Systems · Bicol University — Polangui Campus
 
 ### About me
 
-I build web applications, from user interfaces and backend features to databases and deployment. I also work on 3D models and assets for Roblox projects.
+I develop web applications, working across interfaces, backend functionality, databases, and deployment. I also create 3D models and assets for Roblox projects.
 
-### Technologies
+### Tech stack
 
 **Frontend & UI**  
 `HTML5` · `CSS3` · `JavaScript` · `React` · `Tailwind CSS` · `Blade`
 
-**Backend & authentication**  
-`PHP` · `Laravel` · `Auth.js / NextAuth.js` · `Google OAuth` · `Cloudflare Turnstile`
+**Backend & runtime**  
+`PHP` · `Laravel` · `Node.js`
+
+**Authentication & security**  
+`Auth.js / NextAuth.js` · `Google OAuth` · `Cloudflare Turnstile`
 
 **Databases & ORM**  
 `MySQL` · `MariaDB` · `PostgreSQL` · `Supabase` · `Neon` · `Drizzle ORM / Kit`
@@ -30,9 +33,5 @@ I build web applications, from user interfaces and backend features to databases
 **Development & deployment**  
 `Git` · `GitHub` · `Vite` · `Composer` · `VS Code` · `Figma` · `Vercel` · `Cloudinary`
 
-**3D & additional experience**  
+**3D & other technologies**  
 `Blender` · `Roblox Studio` · `C++` · `MongoDB`
-
----
-
-Explore my public repositories here on GitHub, or visit **[markerick.dev](https://markerick.dev)** for my portfolio and other work.
